@@ -53,8 +53,8 @@ We built **SafeZone TT** because everyone deserves to feel secure in their commu
 ---
 ## UI Prototype & Design (Figma and Excalidraw)
 ### Excalidraw Wireframe: <img width="6076" height="4934" alt="image" src="https://github.com/user-attachments/assets/6a9e72e5-ab80-47eb-9c2c-c40b850947e2" />
-### Interactive High Fidelity Figma Prototype: https://www.figma.com/proto/JPfJzMGwZNw7HUOTcAHE5O/SafeZoneTT?node-id=0-1&t=TJvvDy3taJBQIGvW-1
-### Figma Design File: https://www.figma.com/design/JPfJzMGwZNw7HUOTcAHE5O/SafeZoneTT?node-id=0-1&t=TJvvDy3taJBQIGvW-1
+### [Interactive High Fidelity Figma Prototype](https://www.figma.com/proto/JPfJzMGwZNw7HUOTcAHE5O/SafeZoneTT?node-id=0-1&t=TJvvDy3taJBQIGvW-1)
+### [Figma Design File](https://www.figma.com/design/JPfJzMGwZNw7HUOTcAHE5O/SafeZoneTT?node-id=0-1&t=TJvvDy3taJBQIGvW-1)
 ---
 
 ## 🚀 Getting Started Locally
