@@ -52,8 +52,8 @@ We built **SafeZone TT** because everyone deserves to feel secure in their commu
 
 ---
 ## UI Prototype & Design
-* **[Launch Interactive Prototype](https://www.figma.com/proto/JPfJzMGwZNw7HUOTcAHE5O/SafeZoneTT?node-id=0-1&t=TJvvDy3taJBQIGvW-1)** 
-* **[View Figma Design File](https://www.figma.com/design/JPfJzMGwZNw7HUOTcAHE5O/SafeZoneTT?node-id=0-1&t=TJvvDy3taJBQIGvW-1)** 
+*   **[Launch Interactive Prototype](https://www.figma.com/proto/JPfJzMGwZNw7HUOTcAHE5O/SafeZoneTT?node-id=0-1&t=TJvvDy3taJBQIGvW-1)** 
+*   **[View Figma Design File](https://www.figma.com/design/JPfJzMGwZNw7HUOTcAHE5O/SafeZoneTT?node-id=0-1&t=TJvvDy3taJBQIGvW-1)** 
 ---
 
 ## 🚀 Getting Started Locally
